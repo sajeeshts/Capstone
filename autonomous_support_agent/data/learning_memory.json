@@ -1,0 +1,154 @@
+{
+    "CUST101": {
+        "ORD1002": [
+            {
+                "timestamp": "2026-06-18T20:05:03.376036",
+                "query": "I received the Damaged item",
+                "ai_decision": "escalate",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-18T20:05:40.657974",
+                "query": "I received the Damaged item",
+                "ai_decision": "escalate",
+                "correct_decision": "resolve",
+                "feedback_rating": "👎 No",
+                "feedback": "Please escalate this",
+                "learning_reason": "Customer feedback ('Please escalate this') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            }
+        ],
+        "ORD02100115": [
+            {
+                "timestamp": "2026-06-18T20:33:34.749291",
+                "query": "Is the book ruled or unruled",
+                "ai_decision": "escalate",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-18T20:35:52.864236",
+                "query": "Is the book ruled or unruled",
+                "ai_decision": "escalate",
+                "correct_decision": "resolve",
+                "feedback_rating": "👍 Yes",
+                "feedback": "5 star",
+                "learning_reason": "Customer feedback ('5 star') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            }
+        ]
+    },
+    "CUST102": {
+        "ORD1003": [
+            {
+                "timestamp": "2026-06-18T20:06:15.723930",
+                "query": "I received the damaged order",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            }
+        ]
+    },
+    "CUST104": {
+        "ORD1005": [
+            {
+                "timestamp": "2026-06-18T20:07:16.209179",
+                "query": "My order is delayed",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-18T20:07:41.380422",
+                "query": "My order id delayed",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-18T20:08:13.560477",
+                "query": "My order id delayed",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "👎 No",
+                "feedback": "I need this gets escalated",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-18T20:08:46.733212",
+                "query": "My order is still delayed",
+                "ai_decision": "escalate",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            }
+        ]
+    },
+    "CUST109": {
+        "ORD1010": [
+            {
+                "timestamp": "2026-06-18T20:14:44.600965",
+                "query": "My item was delivered in a damaged condition",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-18T20:15:25.112122",
+                "query": "My item was delivered in a damaged condition",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "👎 No",
+                "feedback": "I need this to be escalated",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-18T20:15:43.837605",
+                "query": "what is my update",
+                "ai_decision": "escalate",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            }
+        ]
+    },
+    "CUST112": {
+        "ORD000514": [
+            {
+                "timestamp": "2026-06-18T20:23:31.039059",
+                "query": "what is my update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            }
+        ]
+    }
+}

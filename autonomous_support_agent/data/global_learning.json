@@ -1,0 +1,55 @@
+{
+    "Damaged Product": {
+        "total_cases": 5,
+        "resolved": 5,
+        "escalated": 0,
+        "positive_feedback": 0,
+        "negative_feedback": 5,
+        "common_feedback": [
+            "",
+            "Please escalate this",
+            "",
+            "",
+            "I need this to be escalated"
+        ],
+        "recommendation": "Recommend automatic resolution."
+    },
+    "Delivery Delay": {
+        "total_cases": 4,
+        "resolved": 4,
+        "escalated": 0,
+        "positive_feedback": 0,
+        "negative_feedback": 4,
+        "common_feedback": [
+            "",
+            "",
+            "I need this gets escalated",
+            ""
+        ],
+        "recommendation": "Recommend automatic resolution."
+    },
+    "Order Status": {
+        "total_cases": 2,
+        "resolved": 2,
+        "escalated": 0,
+        "positive_feedback": 0,
+        "negative_feedback": 2,
+        "common_feedback": [
+            "",
+            ""
+        ],
+        "recommendation": "Recommend automatic resolution."
+    },
+    "Product Information": {
+        "total_cases": 2,
+        "resolved": 2,
+        "escalated": 0,
+        "positive_feedback": 0,
+        "negative_feedback": 2,
+        "common_feedback": [
+            "",
+            "5 star"
+        ],
+        "recommendation": "Recommend automatic resolution."
+    }
+}

@@ -1,0 +1,96 @@
+{
+    "ORD1001": {
+        "customer_id": "CUST100",
+        "status": "Shipped",
+        "product": "iPhone 16",
+        "expected_delivery": "2026-06-20"
+    },
+    "ORD1002": {
+        "customer_id": "CUST101",
+        "status": "Delivered",
+        "product": "Apple TV",
+        "delivery_date": "2026-06-15"
+    },
+    "ORD1003": {
+        "customer_id": "CUST102",
+        "status": "Delivered",
+        "product": "Samsung Galaxy S26",
+        "expected_dispatch": "2026-06-17"
+    },
+    "ORD1004": {
+        "customer_id": "CUST103",
+        "status": "Out for Delivery",
+        "product": "Sony WH-1000XM6 Headphones",
+        "expected_delivery": "2026-06-18"
+    },
+    "ORD1005": {
+        "customer_id": "CUST104",
+        "status": "Delayed",
+        "product": "Dell XPS 15 Laptop",
+        "expected_delivery": "2026-06-23",
+        "delay_reason": "Severe weather conditions"
+    },
+    "ORD1006": {
+        "customer_id": "CUST105",
+        "status": "Cancelled",
+        "product": "Apple Watch Series 11",
+        "refund_status": "Refund Initiated",
+        "refund_expected_by": "2026-06-21"
+    },
+    "ORD1007": {
+        "customer_id": "CUST106",
+        "status": "Replacement Approved",
+        "product": "LG 55-inch OLED TV",
+        "replacement_order": "ORD2001",
+        "expected_delivery": "2026-06-24"
+    },
+    "ORD1008": {
+        "customer_id": "CUST107",
+        "status": "Refund Completed",
+        "product": "Bose SoundLink Speaker",
+        "refund_amount": "$199",
+        "refund_date": "2026-06-16"
+    },
+    "ORD1009": {
+        "customer_id": "CUST108",
+        "status": "Returned",
+        "product": "Canon EOS R8 Camera",
+        "return_received_date": "2026-06-14",
+        "refund_status": "Processing"
+    },
+    "ORD1010": {
+        "customer_id": "CUST109",
+        "status": "Delivered",
+        "product": "Amazon Kindle Paperwhite",
+        "delivery_date": "2026-06-12",
+        "warranty_until": "2027-06-12"
+    },
+    "ORD02100115": {
+        "customer_id": "CUST110",
+        "status": "Delivered",
+        "product": "Note Book",
+        "delivery_date": "2026-06-12",
+        "warranty_until": "2027-06-12"
+    },
+    "ORD0214297": {
+        "customer_id": "CUST111",
+        "status": "Delivered",
+        "product": "Pillow Cover",
+        "delivery_date": "2026-06-11",
+        "warranty_until": "2027-06-12"
+    },
+    "ORD010615": {
+        "customer_id": "CUST112",
+        "status": "Delivered",
+        "product": "The Magic drum by Sudha Murthy",
+        "delivery_date": "2026-06-12",
+        "warranty_until": "2027-06-12"
+    },
+    "ORD000514": {
+        "customer_id": "CUST112",
+        "status": "Delivered",
+        "product": "Logitech Speaker -Z120 2W",
+        "delivery_date": "2026-06-13",
+        "warranty_until": "2027-06-12"
+    }
+}

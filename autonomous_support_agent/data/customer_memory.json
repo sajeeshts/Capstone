@@ -1,0 +1,152 @@
+{
+    "CUST101": {
+        "complaint_count": 0,
+        "interaction_count": 4,
+        "preferred_resolution": "",
+        "preferred_response_style": "standard",
+        "last_feedback": "5 star",
+        "last_feedback_rating": "👍 Yes",
+        "last_order": "ORD02100115",
+        "customer_satisfaction": 0.0,
+        "last_intent": "",
+        "feedback_history": [
+            {
+                "intent": "",
+                "rating": "",
+                "feedback": ""
+            },
+            {
+                "intent": "Damaged Product",
+                "rating": "👎 No",
+                "feedback": "Please escalate this"
+            },
+            {
+                "intent": "",
+                "rating": "👎 No",
+                "feedback": "Please escalate this"
+            },
+            {
+                "intent": "",
+                "rating": "",
+                "feedback": ""
+            },
+            {
+                "intent": "Product Information",
+                "rating": "👍 Yes",
+                "feedback": "5 star"
+            },
+            {
+                "intent": "",
+                "rating": "👍 Yes",
+                "feedback": "5 star"
+            }
+        ]
+    },
+    "CUST102": {
+        "complaint_count": 0,
+        "interaction_count": 1,
+        "preferred_resolution": "",
+        "preferred_response_style": "standard",
+        "last_feedback": "",
+        "last_feedback_rating": "",
+        "last_order": "ORD1003",
+        "customer_satisfaction": 0.0,
+        "last_intent": "",
+        "feedback_history": [
+            {
+                "intent": "",
+                "rating": "",
+                "feedback": ""
+            }
+        ]
+    },
+    "CUST104": {
+        "complaint_count": 0,
+        "interaction_count": 4,
+        "preferred_resolution": "",
+        "preferred_response_style": "standard",
+        "last_feedback": "",
+        "last_feedback_rating": "",
+        "last_order": "ORD1005",
+        "customer_satisfaction": 0.0,
+        "last_intent": "",
+        "feedback_history": [
+            {
+                "intent": "",
+                "rating": "",
+                "feedback": ""
+            },
+            {
+                "intent": "",
+                "rating": "",
+                "feedback": ""
+            },
+            {
+                "intent": "Delivery Delay",
+                "rating": "👎 No",
+                "feedback": "I need this gets escalated"
+            },
+            {
+                "intent": "",
+                "rating": "👎 No",
+                "feedback": "I need this gets escalated"
+            },
+            {
+                "intent": "",
+                "rating": "",
+                "feedback": ""
+            }
+        ]
+    },
+    "CUST109": {
+        "complaint_count": 0,
+        "interaction_count": 3,
+        "preferred_resolution": "",
+        "preferred_response_style": "standard",
+        "last_feedback": "",
+        "last_feedback_rating": "",
+        "last_order": "ORD1010",
+        "customer_satisfaction": 0.0,
+        "last_intent": "",
+        "feedback_history": [
+            {
+                "intent": "",
+                "rating": "",
+                "feedback": ""
+            },
+            {
+                "intent": "Damaged Product",
+                "rating": "👎 No",
+                "feedback": "I need this to be escalated"
+            },
+            {
+                "intent": "",
+                "rating": "👎 No",
+                "feedback": "I need this to be escalated"
+            },
+            {
+                "intent": "",
+                "rating": "",
+                "feedback": ""
+            }
+        ]
+    },
+    "CUST112": {
+        "complaint_count": 0,
+        "interaction_count": 1,
+        "preferred_resolution": "",
+        "preferred_response_style": "standard",
+        "last_feedback": "",
+        "last_feedback_rating": "",
+        "last_order": "ORD000514",
+        "customer_satisfaction": 0.0,
+        "last_intent": "",
+        "feedback_history": [
+            {
+                "intent": "",
+                "rating": "",
+                "feedback": ""
+            }
+        ]
+    }
+}

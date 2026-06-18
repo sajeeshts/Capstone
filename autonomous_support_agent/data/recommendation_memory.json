@@ -1,0 +1,180 @@
+{
+    "Damaged Product": {
+        "recommendation": "Recommend automatic resolution.",
+        "confidence": 1.0,
+        "generated_from_cases": 15,
+        "positive_feedback": 0,
+        "negative_feedback": 0,
+        "examples": [
+            {
+                "query": "I received the Damaged item",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "I received the Damaged item",
+                "decision": "resolve",
+                "feedback": "Please escalate this"
+            },
+            {
+                "query": "I received the damaged order",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "My item was delivered in a damaged condition",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "My item was delivered in a damaged condition",
+                "decision": "resolve",
+                "feedback": "I need this to be escalated"
+            }
+        ],
+        "history": [
+            {
+                "timestamp": "2026-06-18T20:05:03.387051",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-18T20:05:40.663979",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-18T20:06:15.740466",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-18T20:14:44.608512",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-18T20:15:25.130958",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            }
+        ],
+        "last_updated": "2026-06-18T20:15:25.130958"
+    },
+    "Delivery Delay": {
+        "recommendation": "Recommend automatic resolution.",
+        "confidence": 1.0,
+        "generated_from_cases": 10,
+        "positive_feedback": 0,
+        "negative_feedback": 0,
+        "examples": [
+            {
+                "query": "My order is delayed",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "My order id delayed",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "My order id delayed",
+                "decision": "resolve",
+                "feedback": "I need this gets escalated"
+            },
+            {
+                "query": "My order is still delayed",
+                "decision": "resolve",
+                "feedback": ""
+            }
+        ],
+        "history": [
+            {
+                "timestamp": "2026-06-18T20:07:16.215033",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-18T20:07:41.397732",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-18T20:08:13.567039",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-18T20:08:46.751070",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            }
+        ],
+        "last_updated": "2026-06-18T20:08:46.751070"
+    },
+    "Order Status": {
+        "recommendation": "Recommend automatic resolution.",
+        "confidence": 1.0,
+        "generated_from_cases": 3,
+        "positive_feedback": 0,
+        "negative_feedback": 0,
+        "examples": [
+            {
+                "query": "what is my update",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "what is my update",
+                "decision": "resolve",
+                "feedback": ""
+            }
+        ],
+        "history": [
+            {
+                "timestamp": "2026-06-18T20:15:43.854631",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-18T20:23:31.053755",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            }
+        ],
+        "last_updated": "2026-06-18T20:23:31.053755"
+    },
+    "Product Information": {
+        "recommendation": "Recommend automatic resolution.",
+        "confidence": 1.0,
+        "generated_from_cases": 3,
+        "positive_feedback": 0,
+        "negative_feedback": 0,
+        "examples": [
+            {
+                "query": "Is the book ruled or unruled",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "Is the book ruled or unruled",
+                "decision": "resolve",
+                "feedback": "5 star"
+            }
+        ],
+        "history": [
+            {
+                "timestamp": "2026-06-18T20:33:34.768863",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-18T20:35:52.885440",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            }
+        ],
+        "last_updated": "2026-06-18T20:35:52.885440"
+    }
+}
