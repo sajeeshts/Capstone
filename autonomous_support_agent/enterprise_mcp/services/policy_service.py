@@ -38,7 +38,7 @@ class PolicyService:
         )
 
     # -----------------------------------------------------
-    # Legacy MCP Request Handler
+    #  MCP Request Handler
     # -----------------------------------------------------
 
     def handle(

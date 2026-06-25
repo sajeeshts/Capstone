@@ -76,7 +76,7 @@ class ResponseAgent:
                     []
                 )
             ),
-
+    
             "query": state.get(
                 "query",
                 ""

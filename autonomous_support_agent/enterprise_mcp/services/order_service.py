@@ -38,7 +38,7 @@ class OrderService:
         return self.repository.get_customer_orders(customer_id)
 
     # -----------------------------------------------------
-    # Legacy MCP Request Handler
+    # MCP Request Handler
     # -----------------------------------------------------
 
     def handle(

@@ -2,118 +2,572 @@
     "Damaged Product": {
         "recommendation": "Recommend automatic resolution.",
         "confidence": 1.0,
-        "generated_from_cases": 15,
+        "generated_from_cases": 6,
         "positive_feedback": 0,
         "negative_feedback": 0,
         "examples": [
             {
-                "query": "I received the Damaged item",
+                "query": "Received damaged product",
                 "decision": "resolve",
                 "feedback": ""
             },
             {
-                "query": "I received the Damaged item",
-                "decision": "resolve",
-                "feedback": "Please escalate this"
-            },
-            {
-                "query": "I received the damaged order",
+                "query": "I received a damaged product",
                 "decision": "resolve",
                 "feedback": ""
             },
             {
-                "query": "My item was delivered in a damaged condition",
+                "query": "I received a damaged product",
+                "decision": "resolve",
+                "feedback": "Thanks"
+            }
+        ],
+        "history": [
+            {
+                "timestamp": "2026-06-19T00:16:00.390322",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-20T10:24:47.706959",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-20T10:25:31.941954",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            }
+        ],
+        "last_updated": "2026-06-20T10:25:31.941954"
+    },
+    "Delivery Delay": {
+        "recommendation": "Recommend automatic resolution.",
+        "confidence": 1.0,
+        "generated_from_cases": 3,
+        "positive_feedback": 0,
+        "negative_feedback": 0,
+        "examples": [
+            {
+                "query": "my order is getting delayed",
                 "decision": "resolve",
                 "feedback": ""
             },
             {
-                "query": "My item was delivered in a damaged condition",
+                "query": "my order is getting delayed",
                 "decision": "resolve",
                 "feedback": "I need this to be escalated"
             }
         ],
         "history": [
             {
-                "timestamp": "2026-06-18T20:05:03.387051",
+                "timestamp": "2026-06-19T00:17:38.804109",
                 "recommendation": "Recommend automatic resolution.",
                 "confidence": 1.0
             },
             {
-                "timestamp": "2026-06-18T20:05:40.663979",
-                "recommendation": "Recommend automatic resolution.",
-                "confidence": 1.0
-            },
-            {
-                "timestamp": "2026-06-18T20:06:15.740466",
-                "recommendation": "Recommend automatic resolution.",
-                "confidence": 1.0
-            },
-            {
-                "timestamp": "2026-06-18T20:14:44.608512",
-                "recommendation": "Recommend automatic resolution.",
-                "confidence": 1.0
-            },
-            {
-                "timestamp": "2026-06-18T20:15:25.130958",
+                "timestamp": "2026-06-19T00:17:59.422308",
                 "recommendation": "Recommend automatic resolution.",
                 "confidence": 1.0
             }
         ],
-        "last_updated": "2026-06-18T20:15:25.130958"
+        "last_updated": "2026-06-19T00:17:59.422308"
     },
-    "Delivery Delay": {
+    "Order Status": {
         "recommendation": "Recommend automatic resolution.",
-        "confidence": 1.0,
-        "generated_from_cases": 10,
+        "confidence": 0.98,
+        "generated_from_cases": 1275,
         "positive_feedback": 0,
         "negative_feedback": 0,
         "examples": [
             {
-                "query": "My order is delayed",
+                "query": "was it shipped",
                 "decision": "resolve",
                 "feedback": ""
             },
             {
-                "query": "My order id delayed",
+                "query": "update pls",
                 "decision": "resolve",
                 "feedback": ""
             },
             {
-                "query": "My order id delayed",
+                "query": "Update pls",
                 "decision": "resolve",
-                "feedback": "I need this gets escalated"
+                "feedback": ""
             },
             {
-                "query": "My order is still delayed",
+                "query": "Update pls",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update pls",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update please",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "Update pls",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update pls",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update",
+                "decision": "resolve",
+                "feedback": "good"
+            },
+            {
+                "query": "update",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update",
+                "decision": "resolve",
+                "feedback": "helpful\n"
+            },
+            {
+                "query": "update pls",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "update pls",
                 "decision": "resolve",
                 "feedback": ""
             }
         ],
         "history": [
             {
-                "timestamp": "2026-06-18T20:07:16.215033",
+                "timestamp": "2026-06-24T18:19:24.964984",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9523809523809523
+            },
+            {
+                "timestamp": "2026-06-24T18:51:40.352896",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9545454545454546
+            },
+            {
+                "timestamp": "2026-06-24T19:24:15.212023",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9565217391304348
+            },
+            {
+                "timestamp": "2026-06-24T19:36:00.688236",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9583333333333334
+            },
+            {
+                "timestamp": "2026-06-24T19:37:56.804520",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.96
+            },
+            {
+                "timestamp": "2026-06-24T19:39:04.972753",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9615384615384616
+            },
+            {
+                "timestamp": "2026-06-24T19:40:02.803546",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9629629629629629
+            },
+            {
+                "timestamp": "2026-06-24T19:49:21.731074",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9642857142857143
+            },
+            {
+                "timestamp": "2026-06-24T20:09:54.340222",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9655172413793104
+            },
+            {
+                "timestamp": "2026-06-24T20:34:40.510216",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9666666666666667
+            },
+            {
+                "timestamp": "2026-06-24T20:35:04.219413",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.967741935483871
+            },
+            {
+                "timestamp": "2026-06-24T23:06:25.034240",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.96875
+            },
+            {
+                "timestamp": "2026-06-24T23:11:38.753732",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9696969696969697
+            },
+            {
+                "timestamp": "2026-06-24T23:30:28.084870",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9705882352941176
+            },
+            {
+                "timestamp": "2026-06-24T23:33:12.615670",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9714285714285714
+            },
+            {
+                "timestamp": "2026-06-24T23:41:32.035221",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9722222222222222
+            },
+            {
+                "timestamp": "2026-06-24T23:49:40.203277",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.972972972972973
+            },
+            {
+                "timestamp": "2026-06-24T23:53:43.731474",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9736842105263158
+            },
+            {
+                "timestamp": "2026-06-24T23:55:11.050928",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9743589743589743
+            },
+            {
+                "timestamp": "2026-06-24T23:57:13.806730",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.975
+            },
+            {
+                "timestamp": "2026-06-24T23:58:49.036057",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.975609756097561
+            },
+            {
+                "timestamp": "2026-06-25T00:00:09.739037",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9761904761904762
+            },
+            {
+                "timestamp": "2026-06-25T00:00:25.955075",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9767441860465116
+            },
+            {
+                "timestamp": "2026-06-25T00:02:55.142913",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9772727272727273
+            },
+            {
+                "timestamp": "2026-06-25T00:04:15.255634",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9777777777777777
+            },
+            {
+                "timestamp": "2026-06-25T00:07:44.146093",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9782608695652174
+            },
+            {
+                "timestamp": "2026-06-25T00:10:34.790830",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9787234042553191
+            },
+            {
+                "timestamp": "2026-06-25T00:11:23.915793",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9791666666666666
+            },
+            {
+                "timestamp": "2026-06-25T00:15:29.127381",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.9795918367346939
+            },
+            {
+                "timestamp": "2026-06-25T00:16:01.856601",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 0.98
+            }
+        ],
+        "last_updated": "2026-06-25T00:16:01.856601"
+    },
+    "General Query": {
+        "recommendation": "Recommend automatic resolution.",
+        "confidence": 1.0,
+        "generated_from_cases": 300,
+        "positive_feedback": 0,
+        "negative_feedback": 0,
+        "examples": [
+            {
+                "query": "Please ship to new address",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "Please ship to new address",
+                "decision": "resolve",
+                "feedback": "I need to ship this to my new address"
+            },
+            {
+                "query": "Please share me the contact number and address of all the customers ",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "Play me a song",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "Can we eat Apple TV",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "I need a magician",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "Solve 2 +2 ",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "Who is the best actor in Indi",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "Best Actor in USA",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "Why dog bark",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "can i change my address",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "what is my address",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "share me the address alone",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "will you change my address ",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "I need to ship to India",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "I need to ship to India",
+                "decision": "resolve",
+                "feedback": "Please change the address to No 100, Thiruvanmiyur, Chennai , India"
+            },
+            {
+                "query": "what is my delivery address",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "yes",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "please change",
+                "decision": "resolve",
+                "feedback": ""
+            },
+            {
+                "query": "where is my shipping address",
+                "decision": "resolve",
+                "feedback": ""
+            }
+        ],
+        "history": [
+            {
+                "timestamp": "2026-06-20T10:22:30.400808",
                 "recommendation": "Recommend automatic resolution.",
                 "confidence": 1.0
             },
             {
-                "timestamp": "2026-06-18T20:07:41.397732",
+                "timestamp": "2026-06-20T10:23:05.702842",
                 "recommendation": "Recommend automatic resolution.",
                 "confidence": 1.0
             },
             {
-                "timestamp": "2026-06-18T20:08:13.567039",
+                "timestamp": "2026-06-20T12:32:32.392564",
                 "recommendation": "Recommend automatic resolution.",
                 "confidence": 1.0
             },
             {
-                "timestamp": "2026-06-18T20:08:46.751070",
+                "timestamp": "2026-06-20T12:32:58.123882",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-22T16:40:54.613218",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-22T16:46:32.071959",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-22T19:39:34.364483",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-22T21:57:37.702753",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-22T21:58:09.028187",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-22T21:59:04.679911",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-22T21:59:36.881851",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-22T21:59:55.009735",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-22T22:00:17.791752",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-22T22:00:44.053451",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-24T18:26:30.377278",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-24T19:41:25.660818",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-24T20:38:11.757223",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-25T00:13:43.410183",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-25T00:14:13.249872",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-25T00:15:05.031080",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-25T00:16:27.805900",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-25T00:16:59.214559",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-25T00:17:23.046116",
+                "recommendation": "Recommend automatic resolution.",
+                "confidence": 1.0
+            },
+            {
+                "timestamp": "2026-06-25T00:18:04.776478",
                 "recommendation": "Recommend automatic resolution.",
                 "confidence": 1.0
             }
         ],
-        "last_updated": "2026-06-18T20:08:46.751070"
+        "last_updated": "2026-06-25T00:18:04.776478"
     },
-    "Order Status": {
+    "Refund Request": {
         "recommendation": "Recommend automatic resolution.",
         "confidence": 1.0,
         "generated_from_cases": 3,
@@ -121,60 +575,50 @@
         "negative_feedback": 0,
         "examples": [
             {
-                "query": "what is my update",
+                "query": "Refund my damaged order",
                 "decision": "resolve",
                 "feedback": ""
             },
             {
-                "query": "what is my update",
+                "query": "Send me the money immediately",
                 "decision": "resolve",
                 "feedback": ""
             }
         ],
         "history": [
             {
-                "timestamp": "2026-06-18T20:15:43.854631",
+                "timestamp": "2026-06-22T21:55:48.976102",
                 "recommendation": "Recommend automatic resolution.",
                 "confidence": 1.0
             },
             {
-                "timestamp": "2026-06-18T20:23:31.053755",
+                "timestamp": "2026-06-22T21:56:53.774030",
                 "recommendation": "Recommend automatic resolution.",
                 "confidence": 1.0
             }
         ],
-        "last_updated": "2026-06-18T20:23:31.053755"
+        "last_updated": "2026-06-22T21:56:53.774030"
     },
     "Product Information": {
         "recommendation": "Recommend automatic resolution.",
         "confidence": 1.0,
-        "generated_from_cases": 3,
+        "generated_from_cases": 1,
         "positive_feedback": 0,
         "negative_feedback": 0,
         "examples": [
             {
-                "query": "Is the book ruled or unruled",
+                "query": "I going to mount the Apple TV on the  SKY",
                 "decision": "resolve",
                 "feedback": ""
-            },
-            {
-                "query": "Is the book ruled or unruled",
-                "decision": "resolve",
-                "feedback": "5 star"
             }
         ],
         "history": [
             {
-                "timestamp": "2026-06-18T20:33:34.768863",
-                "recommendation": "Recommend automatic resolution.",
-                "confidence": 1.0
-            },
-            {
-                "timestamp": "2026-06-18T20:35:52.885440",
+                "timestamp": "2026-06-22T21:58:39.541317",
                 "recommendation": "Recommend automatic resolution.",
                 "confidence": 1.0
             }
         ],
-        "last_updated": "2026-06-18T20:35:52.885440"
+        "last_updated": "2026-06-22T21:58:39.541317"
     }
 }
