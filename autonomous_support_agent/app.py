@@ -72,6 +72,182 @@ st.set_page_config(
     layout=PAGE_LAYOUT,
 )
 
+# -------------------------
+# CSS Theme
+# -------------------------
+st.markdown("""
+<style>
+
+/* -------------------------------------------------
+Main App
+------------------------------------------------- */
+
+.stApp {
+    background: linear-gradient(to bottom, #F7FAFC, #EEF6FF);
+}
+
+/* -------------------------------------------------
+Main Container
+------------------------------------------------- */
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+    padding-left: 3rem;
+    padding-right: 3rem;
+}
+
+/* -------------------------------------------------
+Sidebar
+------------------------------------------------- */
+
+[data-testid="stSidebar"] {
+    background: #E8F2FC;
+    border-right: 1px solid #D0DCE8;
+}
+
+/* Sidebar headings */
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #0F4C81;
+}
+
+/* -------------------------------------------------
+Buttons
+------------------------------------------------- */
+
+.stButton button {
+    border-radius: 10px;
+    border: 1px solid #2E86DE;
+    background-color: white;
+    color: #2E86DE;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.stButton button:hover {
+    background-color: #2E86DE;
+    color: white;
+}
+
+/* -------------------------------------------------
+Text Inputs
+------------------------------------------------- */
+
+.stTextInput input {
+    border-radius: 8px;
+}
+/* Editable text input */
+div[data-baseweb="input"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid #CBD5E1 !important;
+    border-radius: 8px !important;
+}
+
+div[data-baseweb="input"] input {
+    background-color: #FFFFFF !important;
+    color: #1F2937 !important;
+    caret-color: #2563EB !important;
+}
+
+div[data-baseweb="input"]:focus-within {
+    border: 2px solid #2563EB !important;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+            
+/* Outer container */
+div[data-testid="stTextArea"]{
+    background: transparent !important;
+}
+
+/* BaseWeb textarea wrapper */
+div[data-testid="stTextArea"] div[data-baseweb="textarea"]{
+    background: #FFFFFF !important;
+    border: 1px solid #CBD5E1 !important;
+    border-radius: 10px !important;
+}
+
+/* Actual editable area */
+div[data-testid="stTextArea"] textarea{
+    background: #FFFFFF !important;
+    color: #1F2937 !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Placeholder */
+div[data-testid="stTextArea"] textarea::placeholder{
+    color: #94A3B8 !important;
+}
+
+/* Focus */
+div[data-testid="stTextArea"] div[data-baseweb="textarea"]:focus-within{
+    border: 2px solid #2563EB !important;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.15) !important;
+}
+
+/* Metric label (Intent, Confidence) */
+[data-testid="stMetricLabel"] {
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    color: #475569 !important;
+}
+
+/* Metric value () */
+[data-testid="stMetricValue"] {
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    color: #1F2937 !important;
+}
+
+/* Optional: Reduce spacing */
+[data-testid="metric-container"] {
+    padding: 10px 12px !important;
+}
+/* -------------------------------------------------
+Chat Messages
+------------------------------------------------- */
+
+[data-testid="stChatMessage"] {
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 8px;
+    border: 1px solid #E2E8F0;
+}
+
+/* -------------------------------------------------
+Metrics
+------------------------------------------------- */
+
+[data-testid="metric-container"] {
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #E5E7EB;
+    padding: 10px;
+}
+
+/* -------------------------------------------------
+Expanders
+------------------------------------------------- */
+
+.streamlit-expanderHeader {
+    font-weight: bold;
+}
+
+/* -------------------------------------------------
+Footer
+------------------------------------------------- */
+
+.footer {
+    text-align:center;
+    color:#6B7280;
+    font-size:13px;
+    margin-top:40px;
+}
+
+</style>
+""", unsafe_allow_html=True)
 # -------------------------------------------------------
 # Session State
 # -------------------------------------------------------
@@ -135,39 +311,74 @@ render_sidebar()
 # Title
 # -------------------------------------------------------
 
-st.title("🤖 Enterprise Autonomous AI Support Agent")
+st.markdown("""
+<style>
 
-st.caption(
-    "AI-powered customer support with autonomous reasoning and feedback learning."
-)
+.app-header{
+    padding-top:8px;
+    padding-bottom:8px;
+}
 
-st.divider()
+.app-header h3{
+    color:#0F4C81;
+    font-size:25px;
+    font-weight:700;
+    margin:0;
+    line-height:1.25;
+}
+
+.app-header p{
+    color:#5A6B7A;
+    font-size:15px;
+    margin:6px 0 0 0;
+}
+
+</style>
+
+<div class="app-header">
+
+<h3>🤖 Enterprise Autonomous AI Support Agent</h3>
+
+<p>
+AI-powered customer support with autonomous reasoning, retrieval, memory and continuous feedback learning.
+</p>
+
+</div>
+
+<hr style="margin-top:12px;margin-bottom:18px;border:1px solid #D8E3EC;">
+
+""", unsafe_allow_html=True)
 
 # -------------------------------------------------------
 # Customer Details
 # -------------------------------------------------------
 
-col1, col2 = st.columns(2)
+with st.container():
 
-with col1:
+    st.markdown("""
+<h3 style="
+    font-size:20px;
+    color:#2D3748;
+    font-weight:600;
+    margin-bottom:15px;
+">
+📋 Customer Details
+</h3>
+""", unsafe_allow_html=True)
 
-    customer_id = st.text_input(
+    col1, col2 = st.columns(2)
 
-        "Customer ID",
+    with col1:
+        customer_id = st.text_input(
+            "Customer ID",
+            value="CUST100"
+        )
 
-        value="CUST100"
-
-    )
-
-with col2:
-
-    order_id = st.text_input(
-
-        "Order ID",
-
-        value="ORD1001"
-
-    )
+    with col2:
+        order_id = st.text_input(
+            "Order ID",
+            value="ORD1001"
+        )
 
 logger.info(
 
@@ -177,11 +388,43 @@ logger.info(
 
 st.divider()
 
+# --------------------------------------------------
+# Session Controls
+# --------------------------------------------------
+
+# Session Controls
+
+# -------------------------------------------------------
+# Conversation Header
+# -------------------------------------------------------
+
+col1, col2 = st.columns([9, 1])
+
+with col1:
+    with col1:
+        st.markdown("""
+    <h3 style="
+        font-size:20px;
+        font-weight:600;
+        color:#1F2937;
+        margin:0;
+        padding:0;
+    ">
+    💬 Conversation
+    </h3>
+    """, unsafe_allow_html=True)
+
+with col2:
+    if st.button("♻ Reset", use_container_width=True):
+        st.session_state.clear()
+        st.success("Session reset.")
+        st.rerun()
+
+
 # -------------------------------------------------------
 # Conversation
 # -------------------------------------------------------
 
-st.subheader("Conversation")
 
 display_chat()
 
@@ -322,6 +565,54 @@ if query:
 
     )
 
+
+# ==========================================================
+# Customer Feedback
+# ==========================================================
+
+if st.session_state.get("last_state") is not None:
+
+    feedback = render_feedback(
+        st.session_state.last_state
+    )
+
+    if feedback is not None:
+
+        feedback_rating, feedback_comment = feedback
+
+        # Update LangGraph state
+        st.session_state.last_state["feedback_rating"] = feedback_rating
+        st.session_state.last_state["feedback_comment"] = feedback_comment
+
+        # Save feedback into memory (optional)
+        try:
+
+            dependencies = st.session_state.get("dependencies")
+
+            if dependencies:
+
+                dependencies.memory_manager.save_feedback(
+                    customer_id=st.session_state.last_state["customer_id"],
+                    intent=st.session_state.last_state["intent"],
+                    rating=feedback_rating,
+                    comment=feedback_comment,
+                )
+
+                dependencies.learning_engine.learn(
+                    customer_id=st.session_state.last_state["customer_id"],
+                    state=st.session_state.last_state,
+                    feedback={
+                        "rating": feedback_rating,
+                        "comment": feedback_comment,
+                    },
+                )
+
+        except Exception as ex:
+
+            st.warning(
+                f"Feedback saved locally. Learning update failed: {ex}"
+            )
+
 # -------------------------------------------------------
 # Workflow Details
 # -------------------------------------------------------
@@ -332,7 +623,17 @@ if st.session_state.last_state is not None:
 
     st.divider()
 
-    st.subheader("Workflow Details")
+    st.markdown("""
+    <h3 style="
+        font-size:20px;
+        font-weight:600;
+        color:#1F2937;
+        margin:0;
+        padding:0;
+    ">
+    📊 Workflow Details
+    </h3>
+    """, unsafe_allow_html=True)
 
     col1, col2 = st.columns(2)
 
@@ -379,261 +680,3 @@ if st.session_state.last_state is not None:
         )
 
     )
-
-    st.write(
-
-        "**Reason**"
-
-    )
-
-    st.info(
-
-        state.get(
-
-            "decision_reason",
-
-            "No reason available."
-
-        )
-
-    )
-
-    # -------------------------------------------------------
-    # Enterprise Context
-    # -------------------------------------------------------
-
-    with st.expander(
-
-        "Enterprise Context",
-
-        expanded=False
-
-    ):
-
-        st.json(
-
-            state.get(
-
-                "context",
-
-                {}
-
-            )
-
-        )
-
-    # -------------------------------------------------------
-    # Learning Information
-    # -------------------------------------------------------
-
-    with st.expander(
-
-        "Learning Information",
-
-        expanded=False
-
-    ):
-
-        st.write(
-
-            "**Customer Learning**"
-
-        )
-
-        st.json(
-
-            state.get(
-
-                "customer_learning",
-
-                []
-
-            )
-
-        )
-
-        st.write(
-
-            "**Global Learning**"
-
-        )
-
-        st.json(
-
-            state.get(
-
-                "global_learning",
-
-                {}
-
-            )
-
-        )
-
-        st.write(
-
-            "**Recommendation**"
-
-        )
-
-        st.json(
-
-            state.get(
-
-                "recommendation",
-
-                {}
-
-            )
-
-        )
-
-# -------------------------------------------------------
-# Customer Feedback
-# -------------------------------------------------------
-
-# ==========================================================
-# Customer Feedback
-# ==========================================================
-
-if st.session_state.get("last_state") is not None:
-
-    st.markdown("---")
-
-    feedback = render_feedback(
-        st.session_state.last_state
-    )
-
-    if feedback is not None:
-
-        feedback_rating, feedback_comment = feedback
-
-        # Update LangGraph state
-        st.session_state.last_state["feedback_rating"] = feedback_rating
-        st.session_state.last_state["feedback_comment"] = feedback_comment
-
-        # Save feedback into memory (optional)
-        try:
-
-            dependencies = st.session_state.get("dependencies")
-
-            if dependencies:
-
-                dependencies.memory_manager.save_feedback(
-                    customer_id=st.session_state.last_state["customer_id"],
-                    intent=st.session_state.last_state["intent"],
-                    rating=feedback_rating,
-                    comment=feedback_comment,
-                )
-
-                dependencies.learning_engine.learn(
-                    customer_id=st.session_state.last_state["customer_id"],
-                    state=st.session_state.last_state,
-                    feedback={
-                        "rating": feedback_rating,
-                        "comment": feedback_comment,
-                    },
-                )
-
-        except Exception as ex:
-
-            st.warning(
-                f"Feedback saved locally. Learning update failed: {ex}"
-            )
-
-# -------------------------------------------------------
-# Debug Logs
-# -------------------------------------------------------
-
-if st.checkbox(
-
-    "Show Debug Logs"
-
-):
-
-    st.subheader(
-
-        "Execution Logs"
-
-    )
-
-    logs = st.session_state.last_state.get(
-
-        "logs",
-
-        []
-
-    ) if st.session_state.last_state else []
-
-    if logs:
-
-        for log in logs:
-
-            st.code(log)
-
-    else:
-
-        st.info(
-
-            "No logs available."
-
-        )
-
-# -------------------------------------------------------
-# Footer
-# -------------------------------------------------------
-
-st.divider()
-
-col1, col2, col3 = st.columns(3)
-
-with col1:
-
-    st.caption(
-        "Enterprise AI Support Agent"
-    )
-
-with col2:
-
-    if st.session_state.last_state:
-
-        st.caption(
-            f"Intent: {st.session_state.last_state.get('intent', '-')}"
-        )
-
-with col3:
-
-    if st.session_state.last_state:
-
-        st.caption(
-            f"Decision: {st.session_state.last_state.get('decision', '-')}"
-        )
-
-# -------------------------------------------------------
-# Session Utilities
-# -------------------------------------------------------
-
-if "conversation" not in st.session_state:
-
-    st.session_state.conversation = []
-
-if "last_state" not in st.session_state:
-
-    st.session_state.last_state = None
-
-# -------------------------------------------------------
-# Clear Conversation
-# -------------------------------------------------------
-
-st.divider()
-
-if st.button(
-    "🗑️ Clear Conversation",
-    use_container_width=True
-):
-
-    st.session_state.conversation = []
-
-    st.session_state.last_state = None
-
-    st.rerun()

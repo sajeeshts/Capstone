@@ -88,7 +88,7 @@ def render_feedback(feedback_agent, learning_agent):
 
     comments = st.text_area(
 
-        "Additional Comments",
+        "Feedback Comments",
 
         key="feedback_comment"
 

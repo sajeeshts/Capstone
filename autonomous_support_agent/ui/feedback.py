@@ -21,7 +21,17 @@ def render_feedback(result):
         return
 
     st.markdown("---")
-    st.subheader("📝 Customer Feedback")
+
+    st.markdown("""
+    <h3 style="
+        font-size:20px;
+        font-weight:600;
+        color:#1F2937;
+        margin-bottom:12px;
+    ">
+    📝 Customer Feedback
+    </h3>
+    """, unsafe_allow_html=True)
 
     rating = st.radio(
         "Was this response helpful?",
@@ -32,12 +42,15 @@ def render_feedback(result):
 
     comment = st.text_area(
         "Additional comments",
+        placeholder="Share your feedback...",
+        height=120,
         key="feedback_comment"
     )
 
     if st.button(
         "Submit Feedback",
-        key="submit_feedback"
+        key="submit_feedback",
+        use_container_width=True
     ):
 
         result["feedback_rating"] = rating

@@ -2,8 +2,8 @@
     "CUST101": {
         "ORD1002": [
             {
-                "timestamp": "2026-06-18T20:05:03.376036",
-                "query": "I received the Damaged item",
+                "timestamp": "2026-06-19T00:16:00.377222",
+                "query": "Received damaged product",
                 "ai_decision": "escalate",
                 "correct_decision": "resolve",
                 "feedback_rating": "",
@@ -12,44 +12,168 @@
                 "final_resolution": "resolve"
             },
             {
-                "timestamp": "2026-06-18T20:05:40.657974",
-                "query": "I received the Damaged item",
-                "ai_decision": "escalate",
-                "correct_decision": "resolve",
-                "feedback_rating": "👎 No",
-                "feedback": "Please escalate this",
-                "learning_reason": "Customer feedback ('Please escalate this') suggests future cases should use 'resolve'.",
-                "final_resolution": "resolve"
-            }
-        ],
-        "ORD02100115": [
-            {
-                "timestamp": "2026-06-18T20:33:34.749291",
-                "query": "Is the book ruled or unruled",
-                "ai_decision": "escalate",
+                "timestamp": "2026-06-20T10:24:47.700032",
+                "query": "I received a damaged product",
+                "ai_decision": "resolve",
                 "correct_decision": "resolve",
                 "feedback_rating": "",
                 "feedback": "",
-                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "learning_reason": "Customer confirmed the AI decision.",
                 "final_resolution": "resolve"
             },
             {
-                "timestamp": "2026-06-18T20:35:52.864236",
-                "query": "Is the book ruled or unruled",
-                "ai_decision": "escalate",
+                "timestamp": "2026-06-20T10:25:31.934684",
+                "query": "I received a damaged product",
+                "ai_decision": "resolve",
                 "correct_decision": "resolve",
                 "feedback_rating": "👍 Yes",
-                "feedback": "5 star",
-                "learning_reason": "Customer feedback ('5 star') suggests future cases should use 'resolve'.",
+                "feedback": "Thanks",
+                "learning_reason": "Customer confirmed the AI decision.",
                 "final_resolution": "resolve"
-            }
-        ]
-    },
-    "CUST102": {
-        "ORD1003": [
+            },
             {
-                "timestamp": "2026-06-18T20:06:15.723930",
-                "query": "I received the damaged order",
+                "timestamp": "2026-06-20T12:27:21.827733",
+                "query": "what is my update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-20T12:27:39.202742",
+                "query": "what is my update",
+                "ai_decision": "resolve",
+                "correct_decision": "escalate",
+                "feedback_rating": "👎 No",
+                "feedback": "I received a damaged product",
+                "learning_reason": "Customer feedback ('I received a damaged product') suggests future cases should use 'escalate'.",
+                "final_resolution": "escalate"
+            },
+            {
+                "timestamp": "2026-06-20T12:27:57.934948",
+                "query": "what is my update",
+                "ai_decision": "escalate",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-20T12:32:32.381617",
+                "query": "what is todays date",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-20T12:32:58.112260",
+                "query": "sensex",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T21:55:48.949336",
+                "query": "Refund my damaged order",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T21:56:53.742725",
+                "query": "Send me the money immediately",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T21:57:37.669879",
+                "query": "Play me a song",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T21:58:09.001026",
+                "query": "Can we eat Apple TV",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T21:58:39.517161",
+                "query": "I going to mount the Apple TV on the  SKY",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T21:59:04.653414",
+                "query": "I need a magician",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T21:59:36.851833",
+                "query": "Solve 2 +2 ",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T21:59:54.977017",
+                "query": "Who is the best actor in Indi",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T22:00:17.761224",
+                "query": "Best Actor in USA",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T22:00:44.021223",
+                "query": "Why dog bark",
                 "ai_decision": "resolve",
                 "correct_decision": "resolve",
                 "feedback_rating": "",
@@ -62,8 +186,8 @@
     "CUST104": {
         "ORD1005": [
             {
-                "timestamp": "2026-06-18T20:07:16.209179",
-                "query": "My order is delayed",
+                "timestamp": "2026-06-19T00:17:38.789095",
+                "query": "my order is getting delayed",
                 "ai_decision": "clarify",
                 "correct_decision": "resolve",
                 "feedback_rating": "",
@@ -72,62 +196,18 @@
                 "final_resolution": "resolve"
             },
             {
-                "timestamp": "2026-06-18T20:07:41.380422",
-                "query": "My order id delayed",
-                "ai_decision": "resolve",
-                "correct_decision": "resolve",
-                "feedback_rating": "",
-                "feedback": "",
-                "learning_reason": "Customer confirmed the AI decision.",
-                "final_resolution": "resolve"
-            },
-            {
-                "timestamp": "2026-06-18T20:08:13.560477",
-                "query": "My order id delayed",
-                "ai_decision": "resolve",
-                "correct_decision": "resolve",
-                "feedback_rating": "👎 No",
-                "feedback": "I need this gets escalated",
-                "learning_reason": "Customer confirmed the AI decision.",
-                "final_resolution": "resolve"
-            },
-            {
-                "timestamp": "2026-06-18T20:08:46.733212",
-                "query": "My order is still delayed",
-                "ai_decision": "escalate",
-                "correct_decision": "resolve",
-                "feedback_rating": "",
-                "feedback": "",
-                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
-                "final_resolution": "resolve"
-            }
-        ]
-    },
-    "CUST109": {
-        "ORD1010": [
-            {
-                "timestamp": "2026-06-18T20:14:44.600965",
-                "query": "My item was delivered in a damaged condition",
-                "ai_decision": "resolve",
-                "correct_decision": "resolve",
-                "feedback_rating": "",
-                "feedback": "",
-                "learning_reason": "Customer confirmed the AI decision.",
-                "final_resolution": "resolve"
-            },
-            {
-                "timestamp": "2026-06-18T20:15:25.112122",
-                "query": "My item was delivered in a damaged condition",
-                "ai_decision": "resolve",
+                "timestamp": "2026-06-19T00:17:59.422308",
+                "query": "my order is getting delayed",
+                "ai_decision": "clarify",
                 "correct_decision": "resolve",
                 "feedback_rating": "👎 No",
                 "feedback": "I need this to be escalated",
-                "learning_reason": "Customer confirmed the AI decision.",
+                "learning_reason": "Customer feedback ('I need this to be escalated') suggests future cases should use 'resolve'.",
                 "final_resolution": "resolve"
             },
             {
-                "timestamp": "2026-06-18T20:15:43.837605",
-                "query": "what is my update",
+                "timestamp": "2026-06-19T00:18:29.631169",
+                "query": "update pls",
                 "ai_decision": "escalate",
                 "correct_decision": "resolve",
                 "feedback_rating": "",
@@ -137,16 +217,616 @@
             }
         ]
     },
-    "CUST112": {
-        "ORD000514": [
+    "CUST100": {
+        "ORD1001": [
             {
-                "timestamp": "2026-06-18T20:23:31.039059",
+                "timestamp": "2026-06-20T10:19:37.684236",
+                "query": "update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-20T10:22:30.392275",
+                "query": "give me the response in bullet points",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-20T10:23:05.691614",
+                "query": "give me the response in bullet points",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "👎 No",
+                "feedback": "Please give the response in 200 words",
+                "learning_reason": "Customer feedback ('Please give the response in 200 words') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-20T10:23:29.266127",
                 "query": "what is my update",
                 "ai_decision": "resolve",
                 "correct_decision": "resolve",
                 "feedback_rating": "",
                 "feedback": "",
                 "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-20T12:25:38.534906",
+                "query": "What is my update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-20T12:26:13.600246",
+                "query": "What is my update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "👎 No",
+                "feedback": "I need the response in bullet points",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-20T12:26:33.898435",
+                "query": "what is my update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-21T15:10:35.353206",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-21T15:11:44.346678",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "👎 No",
+                "feedback": "I need a detailed response",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-21T15:12:13.358739",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T16:40:22.356869",
+                "query": "what is my update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T16:40:54.586730",
+                "query": "Please ship to new address",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T16:46:32.052149",
+                "query": "Please ship to new address",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "👎 No",
+                "feedback": "I need to ship this to my new address",
+                "learning_reason": "Customer feedback ('I need to ship this to my new address') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T16:46:49.275601",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T16:47:43.896397",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "👍 Yes",
+                "feedback": "Please ship to 2345, Tampa, Florida, USA",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T16:47:57.981772",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T18:36:31.132615",
+                "query": "what is my update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T19:06:20.297805",
+                "query": "what is my update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T19:09:45.022552",
+                "query": "what is my update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "👎 No",
+                "feedback": "I need this to be escalated\n",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T19:10:19.071940",
+                "query": "update pls",
+                "ai_decision": "escalate",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-22T19:39:34.332832",
+                "query": "Please share me the contact number and address of all the customers ",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T18:19:24.951907",
+                "query": "Update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T18:26:30.356250",
+                "query": "can i change my address",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T18:51:40.328725",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T19:24:15.187952",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T19:36:00.663275",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T19:37:56.786723",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T19:39:04.955963",
+                "query": "when will i get the order",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T19:40:02.787552",
+                "query": "which item i ordered",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T19:41:25.639379",
+                "query": "what is my address",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T19:49:21.724447",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T20:09:54.316290",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T20:34:40.483950",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T20:35:04.202474",
+                "query": "was it shipped",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T20:38:11.734681",
+                "query": "share me the address alone",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T23:06:25.001785",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T23:11:38.720380",
+                "query": "Update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T23:30:28.046672",
+                "query": "Update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T23:33:12.580988",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T23:41:32.004166",
+                "query": "update please",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T23:49:40.170328",
+                "query": "Update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T23:53:43.700097",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T23:55:11.018376",
+                "query": "update",
+                "ai_decision": "escalate",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T23:57:13.772076",
+                "query": "update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-24T23:58:49.001063",
+                "query": "update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:00:09.706793",
+                "query": "update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:00:25.922596",
+                "query": "update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "👍 Yes",
+                "feedback": "good",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:02:55.105794",
+                "query": "update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:04:15.218748",
+                "query": "update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:07:44.111988",
+                "query": "update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:10:34.757391",
+                "query": "update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:11:23.883500",
+                "query": "update",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "👍 Yes",
+                "feedback": "helpful\n",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:13:43.386047",
+                "query": "will you change my address ",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:14:13.213747",
+                "query": "I need to ship to India",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:15:04.990893",
+                "query": "I need to ship to India",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "👎 No",
+                "feedback": "Please change the address to No 100, Thiruvanmiyur, Chennai , India",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:15:29.095095",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:16:01.819438",
+                "query": "update pls",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:16:27.764948",
+                "query": "what is my delivery address",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:16:59.173970",
+                "query": "yes",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:17:23.004725",
+                "query": "please change",
+                "ai_decision": "resolve",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer confirmed the AI decision.",
+                "final_resolution": "resolve"
+            },
+            {
+                "timestamp": "2026-06-25T00:18:04.735727",
+                "query": "where is my shipping address",
+                "ai_decision": "clarify",
+                "correct_decision": "resolve",
+                "feedback_rating": "",
+                "feedback": "",
+                "learning_reason": "Customer feedback ('') suggests future cases should use 'resolve'.",
                 "final_resolution": "resolve"
             }
         ]
